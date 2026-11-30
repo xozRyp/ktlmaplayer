@@ -1,5 +1,5 @@
 {
-  "customizedPaywall": true,
+  "customizedPaywall": false,
   "defaultPlan": "lifetime",
   "revenueCat": {
     "enabled": true,
