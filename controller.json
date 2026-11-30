@@ -1,54 +1,25 @@
 {
   "app": {
     "enabled": true,
+    "maintenanceMessage": "",
     "forceUpdate": false,
-    "maintenanceMessage": "We're updating the app. Please try again later.",
-    "updateMessage": "A new version is available. Please update to continue.",
-    "appStoreUrl": "https://apps.apple.com/app/idXXXXXX",
-    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.yourapp"
-  },
-  
-  "features": {
-    "demo": true
-  },
-  "ads": {
-    "enabled": false,
-    "showPrivacySettings": true,
-    "adUnits": {
-      "banner": "ca-app-pub-3940256099942544/6300978111",
-      "interstitial": "ca-app-pub-3940256099942544/1033173712",
-      "rewarded": "ca-app-pub-3940256099942544/5224354917",
-      "native": "ca-app-pub-3940256099942544/2247696110",
-      "appOpen": "ca-app-pub-3940256099942544/9257395921"
-    },
-    "nativeAdMenuEnabled": true,
-    "nativeAdWelcomeEnabled": true,
-    "nativeAdAccountsEnabled": true,
-    "timing": {
-      "interstitialMinInterval": 0,
-      "appOpenMinInterval": 30,
-      "appOpenMaxAgeHours": 4,
-      "appOpenMinBackgroundTime": 30,
-      "minBackgroundSecondsForResume": 5,
-      "maxAdLoadRetries": 3,
-      "adLoadRetryDelay": 5
-    },
-    "actionsBeforeInterstitial": {
-      "live": 5,
-      "movie": 5,
-      "series": 5,
-      "favorites": 5,
-      "category": 5,
-      "watching": 5,
-      "search": 5,
-      "settings": 5,
-      "onboarding": 5
-    }
+    "minVersion": "1.0.0",
+    "appStoreUrl": "",
+    "playStoreUrl": "",
+    "updateMessage": "A newer release of STB Portal & Perfect TV Player is available with playback improvements.",
+    "app_translate": false,
+    "app_translate_languages": ["en", "fr", "es", "ar", "de", "it", "pt", "tr"]
   },
   "pages": {
     "onboarding": true,
     "gettingStarted": false
-    
+  },
+  "features": {
+    "demo": true,
+    "xtream": true,
+    "m3u": true,
+    "stbPortal": true,
+    "multiAccount": true
   },
   "subscription": {
     "enabled": true,
@@ -57,48 +28,76 @@
     "moviesLocked": false,
     "seriesLocked": false,
     "liveTvLocked": false,
-    "qualityUpgradeEnabled": true,
-    "gettingStarted": {
-      "liveTvLocked": true,
-      "moviesLocked": true,
-      "seriesLocked": true
+    "qualityUpgradeEnabled": true
+  },
+  "stbSubscription": {
+    "enabled": true,
+    "paywallOnLaunch": false,
+    "liveTvLocked": false,
+    "moviesLocked": false,
+    "seriesLocked": false,
+    "qualityUpgradeEnabled": true
+  },
+  "ads": {
+    "enabled": false,
+    "showPrivacySettings": true,
+    "enableNativeAds": true,
+    "enableInterstitialAds": true,
+    "enableAppOpenAds": true,
+    "enableRewardedAds": true,
+    "nativeAdMenuEnabled": true,
+    "nativeAdWelcomeEnabled": true,
+    "nativeAdAccountsEnabled": true,
+    "nativeAdEnabledLive": true,
+    "nativeAdEnabledCatchup": true,
+    "nativeAdEnabledSearch": true,
+    "enableRewardedInterstitialAds": false,
+    "disableAdsForPremium": true,
+    "preloadAds": true,
+    "showAppOpenOnFirstLaunch": false,
+    "interstitialBlockedScreens": [
+      "PaywallScreen",
+      "SettingsScreen",
+      "XtreamLoginScreen",
+      "StbPortalLoginScreen",
+      "M3uImportScreen",
+      "TheaterPlayerScreen"
+    ],
+    "maxAdLoadRetries": 3,
+    "adLoadRetryDelay": 3,
+    "adUnits": {
+      "banner": "",
+      "interstitial": "",
+      "rewarded": "",
+      "rewardedInterstitial": "",
+      "native": "",
+      "appOpen": ""
+    },
+    "timing": {
+      "interstitialMinInterval": 90,
+      "appOpenMinInterval": 180,
+      "appOpenMaxAgeHours": 4,
+      "appOpenMinBackgroundTime": 30,
+      "minBackgroundSecondsForResume": 30,
+      "actionsBeforeInterstitial": 3
+    },
+    "actionsBeforeInterstitial": {
+      "live": 4,
+      "movie": 3,
+      "series": 3,
+      "favorites": 4,
+      "category": 5,
+      "watching": 3,
+      "search": 5,
+      "settings": 99,
+      "onboarding": 99
     }
   },
-  "dialogs": {
-    "disclaimer": {
-      "enabled": true,
-      "title": "Welcome to {appName}",
-      "body": [
-        "{appName} is your premium media player — designed to deliver the best streaming experience with your own playlists and content sources.",
-        "You're in full control. Add your playlists and enjoy cinema-quality playback, smart guides, and powerful features. Please ensure you have the right to access any content you stream."
-      ],
-      "buttonText": "Let's Go"
-    },
-    "proPlayerConfirmation": {
-      "enabled": true,
-      "title": "Go Pro",
-      "features": [
-        "Cinema-quality HD & 4K experience",
-        "Smart TV guide with catch-up",
-        "Stream across all your devices",
-        "Compatible with your playlists"
-      ],
-      "disclaimer": "Pro unlocks the full player experience — bring your favorite playlists and enjoy premium playback.",
-      "cancelButton": "Not Now",
-      "ctaButton": "Explore Pro"
-    },
-    "unlockPremium": {
-      "enabled": true,
-      "title": "Your Premium Player",
-      "subtitle": "Add your playlist and start watching instantly",
-      "features": [
-        "Stunning HD & 4K Playback",
-        "Live TV Guide & Catch-Up",
-        "Smart Favorites & Quick Access",
-        "Stream on Any Device"
-      ],
-      "laterButton": "Maybe Later",
-      "ctaButton": "Get Started"
-    }
+  "urls": {
+    "privacyUrl": "https://xozryp.github.io/ktlmaplayer/privacy",
+    "termsUrl": "https://xozryp.github.io/ktlmaplayer/terms",
+    "supportUrl": "https://xozryp.github.io/ktlmaplayer/support",
+    "contactUrl": "https://xozryp.github.io/ktlmaplayer/contact",
+    "aboutUsUrl": "https://xozryp.github.io/ktlmaplayer/about"
   }
 }
