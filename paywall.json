@@ -1,96 +1,6 @@
-
 {
-  "version": "1.0",
-  "customizedPaywall": false,
-  "media": {
-    "type": "image",
-    "url": "",
-    "fallbackUrl": "assets/images/subscription/premium_backdrop.png"
-  },
-  "texts": {
-    "badge": "TTAPPNAME PRO",
-    "title": "Unlock Premium\nStreaming",
-    "subtitle": "Join thousands of users who upgraded",
-    "ctaButton": {
-      "weekly": "Subscribe Now",
-      "monthly": "Subscribe Now",
-      "yearly": "Subscribe Now",
-      "lifetime": "Get Lifetime Access",
-      "default": "Continue"
-    },
-    "restoreButton": "Restore Purchases",
-    "cancelAnytime": "Cancel anytime. No questions asked.",
-    "loadingPlans": "Loading exclusive offers...",
-    "processingPurchase": "Unlocking Pro...",
-    "successTitle": "Welcome to Pro! 🎉",
-    "successMessage": "You now have unlimited access to all premium features!",
-    "successButton": "Start Streaming",
-    "activeTitle": "You're a Pro! 🎉",
-    "errorTitle": "Unable to load plans",
-    "errorMessage": "Please check your connection and try again",
-    "retryButton": "Try Again"
-  },
-  "urgency": {
-    "enabled": true,
-    "title": "🔥 LIMITED TIME OFFER",
-    "subtitle": "Special pricing ends in:",
-    "timerMinutes": 15
-  },
-  "socialProof": {
-    "enabled": true,
-    "userCount": "25,000+",
-    "userCountLabel": "happy users",
-    "rating": "4.8",
-    "ratingCount": "1.2K ratings",
-    "testimonials": [
-      {
-        "text": "Best IPTV player I've ever used!",
-        "author": "Alex M.",
-        "avatar": "A"
-      },
-      {
-        "text": "Worth every penny. No ads is amazing!",
-        "author": "Sarah K.",
-        "avatar": "S"
-      },
-      {
-        "text": "Finally a premium streaming experience!",
-        "author": "Mike R.",
-        "avatar": "M"
-      }
-    ]
-  },
-  "trustBadges": {
-    "enabled": true,
-    "items": [
-      {"icon": "shield_check", "label": "Secure Payment"},
-      {"icon": "refresh", "label": "Cancel Anytime"},
-      {"icon": "verified", "label": "30-Day Guarantee"}
-    ]
-  },
-  "planBadges": {
-    "weekly": null,
-    "monthly": "POPULAR",
-    "lifetime": "BEST VALUE"
-  },
-  "savings": {
-    "weekly": null,
-    "monthly": null,
-    "lifetime": "SAVE 80%"
-  },
-  "features": [
-    {"icon": "block", "label": "No Ads", "benefit": "Uninterrupted streaming"},
-    {"icon": "hd", "label": "4K Quality", "benefit": "Crystal clear video"},
-    {"icon": "speed", "label": "Fast Loading", "benefit": "Optimized performance"},
-    {"icon": "play_circle", "label": "All Channels", "benefit": "Unlimited access"},
-    {"icon": "movie", "label": "VOD content", "benefit": "Watch Movies/series"},
-    {"icon": "support_agent", "label": "Priority Support", "benefit": "24/7 assistance"}
-  ],
-  "links": {
-  "termsUrl": "https://xozryp.github.io/ktlmaplayer/terms",
-  "privacyUrl": "https://xozryp.github.io/ktlmaplayer/privacy",
-  "eulaUrl": "https://xozryp.github.io/ktlmaplayer/terms"
-  },
+  "customizedPaywall": true,
+  "defaultPlan": "lifetime",
   "revenueCat": {
     "enabled": true,
     "ios_api_key": "appl_lifzytDnXMxwTSxUKftdpmUREWA",
@@ -111,5 +21,76 @@
       "premium": "ktlma_player_pro",
       "pro": "ktlma_player_pro"
     }
-  }
+  },
+  "texts": {
+    "badge": "STUDIO PASS",
+    "title": "Elevate Every Stream in 4K HDR",
+    "subtitle": "Ad-free 1080p & 4K Vivid HDR across Xtream, STB Portal (Virtual ID), M3U & local media.",
+    "sourcesBadge": "Xtream · STB Portal (Virtual ID) · M3U · Local",
+    "ctaButton": "Continue",
+    "restoreButton": "Restore Purchases",
+    "trustLine": "Secured by Apple / Google • Instant Unlock • Cancel Anytime"
+  },
+  "features": [
+    {
+      "id": "no_ads",
+      "icon": "no_ads",
+      "title": "100% Ad-Free Across All Portals",
+      "subtitle": "Zero banners, interstitials, or ad breaks on Xtream, STB Portal (Virtual ID) & M3U"
+    },
+    {
+      "id": "hdr_master",
+      "icon": "hdr",
+      "title": "1080p & 4K Vivid HDR",
+      "subtitle": "Unlock 1080p & 4K streaming, Vivid HDR & Cinema presets for Live TV, Movies & Series"
+    },
+    {
+      "id": "night_dsp",
+      "icon": "night_dsp",
+      "title": "200% Volume Boost & Night Sound",
+      "subtitle": "Clearer late-night dialogue and up to 200% volume boost across every portal"
+    },
+    {
+      "id": "split_monitor",
+      "icon": "split_monitor",
+      "title": "2-Up Live Split View & Stream Info",
+      "subtitle": "Watch two live channels side by side on Xtream, STB Portal (Virtual ID) & M3U"
+    }
+  ],
+  "planTitles": {
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "lifetime": "Lifetime"
+  },
+  "planBadges": {
+    "weekly": null,
+    "monthly": "MOST POPULAR",
+    "yearly": "BEST VALUE",
+    "lifetime": "OWN FOREVER"
+  },
+  "savings": {
+    "weekly": null,
+    "monthly": "SAVE 38%",
+    "yearly": "SAVE 58%",
+    "lifetime": "ONE-TIME"
+  },
+  "urgency": {
+    "enabled": false,
+    "windowHours": 24,
+    "title": "Introductory Offer",
+    "subtitle": "Limited-time pricing"
+  },
+  "socialProof": {
+    "enabled": false,
+    "rating": "4.9",
+    "ratingCount": "",
+    "quote": ""
+  },
+  "links": {
+    "privacyUrl": "https://xozryp.github.io/ktlmaplayer/privacy",
+    "termsUrl": "https://xozryp.github.io/ktlmaplayer/terms",
+    "eulaUrl": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+  },
+  "legalFooter": "Payment is charged to your Apple ID account at confirmation of purchase.\nSubscriptions automatically renew unless canceled at least 24 hours before the end of the current period."
 }
