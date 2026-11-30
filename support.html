@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <!-- Route: /support -> support.html -->
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>KTLMA Player — Support Center</title>
-  <meta name="description" content="Official customer support, setup guides, and troubleshooting FAQ for [BRAND_NAME].">
+  <title>STB Portal &amp; Perfect TV Player — Support Center</title>
+  <meta name="description" content="Official customer support, setup guides, and troubleshooting FAQ for STB Portal &amp; Perfect TV Player.">
   <link rel="canonical" href="https://xozryp.github.io/ktlmaplayer/support">
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%23D4AF37'/%3E%3Cpolygon%20points='12,9%2024,16%2012,23'%20fill='%23FFFFFF'/%3E%3C/svg%3E">
   <style>
@@ -90,7 +90,7 @@
     <div class="header-inner">
       <a href="about.html" class="brand-link">
         <span class="brand-dot" aria-hidden="true"></span>
-        <span>KTLMA Player</span>
+        <span>STB Portal &amp; Perfect TV Player</span>
       </a>
       <nav class="nav-desk" aria-label="Main Navigation">
         <a href="terms.html" class="nav-link">Terms</a>
@@ -126,15 +126,15 @@
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
         </div>
         <h2 class="topic-title">Getting Started</h2>
-        <p class="topic-desc">Learn how to import M3U URLs, configure Xtream Codes profiles, and sync favorites.</p>
+        <p class="topic-desc">Learn how to import M3U links, connect Xtream or STB Portal (Virtual ID) profiles, and organize favorites.</p>
       </section>
 
       <section class="topic-card">
         <div class="icon-chip" aria-hidden="true">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
         </div>
-        <h2 class="topic-title">Playback &amp; Hardware</h2>
-        <p class="topic-desc">Troubleshoot video buffering, audio synchronization, hardware decoding, and subtitle styling.</p>
+        <h2 class="topic-title">Playback &amp; Video</h2>
+        <p class="topic-desc">Troubleshoot video buffering, audio synchronization, picture quality, and subtitle styling.</p>
       </section>
 
       <section class="topic-card">
@@ -153,11 +153,21 @@
     <div class="faq-stack">
       <details class="faq-card">
         <summary class="faq-summary">
-          <span>How do I add an M3U or Xtream Codes playlist?</span>
+          <span>How do I add an M3U, Xtream, or STB Portal (Virtual ID) source?</span>
           <span class="faq-indicator" aria-hidden="true">+</span>
         </summary>
         <div class="faq-content">
-          To add your playlist, open <strong>[BRAND_NAME]</strong> and tap the <strong>+</strong> icon on the home screen or navigate to <strong>Profiles &gt; Add Source</strong>. You can choose either <em>M3U Playlist URL</em> or <em>Xtream Codes API</em>. Enter your provider URL, credentials (if using Xtream), and choose an optional profile nickname. The app will parse and organize your live channels, movies, and series locally.
+          Open <strong>STB Portal &amp; Perfect TV Player</strong> and select <strong>Add Source</strong> on the Source Hub. Choose <em>Xtream Portal</em>, <em>STB Portal (Virtual ID)</em>, or <em>M3U Playlist / Local File</em>. For <strong>STB Portal (Virtual ID)</strong>, enter your registered portal URL and either use the generated <code>00:1A:79:XX:XX:XX</code> Virtual Portal ID or edit it to match your registered portal profile (optional portal login and custom serial overrides are available under <em>Advanced Portal Options</em>). All libraries are stored locally on your device.
+        </div>
+      </details>
+
+      <details class="faq-card">
+        <summary class="faq-summary">
+          <span>What is a Virtual Portal ID (MAC Format) and does it access my device hardware?</span>
+          <span class="faq-indicator" aria-hidden="true">+</span>
+        </summary>
+        <div class="faq-content">
+          No. The <strong>Virtual Portal ID</strong> (<code>00:1A:79:XX:XX:XX</code>) is a 100% randomly generated virtual identifier created and saved locally on your device strictly for portal login compatibility. STB Portal &amp; Perfect TV Player <strong>never</strong> reads your device&rsquo;s Wi-Fi MAC address or hardware identifiers, and you can edit or regenerate a fresh Virtual Portal ID at any time.
         </div>
       </details>
 
@@ -167,7 +177,7 @@
           <span class="faq-indicator" aria-hidden="true">+</span>
         </summary>
         <div class="faq-content">
-          Most playlist loading issues stem from a typo in the URL or temporary server downtime at your provider. Verify that your M3U URL or Xtream server address begins with <code>http://</code> or <code>https://</code> and contains no spaces. If your server uses plain HTTP, ensure your connection allows local network media requests. You can also re-add the profile to refresh your cached index.
+          Most playlist loading issues stem from a typo in the URL or temporary server downtime at your provider. Verify that your M3U URL or Xtream server address begins with <code>http://</code> or <code>https://</code> and contains no spaces. You can also refresh or re-add the profile to reload your library.
         </div>
       </details>
 
@@ -178,9 +188,9 @@
         </summary>
         <div class="faq-content">
           If streams stutter or buffer frequently:
-          <br>1. Check your Wi-Fi or cellular bandwidth speed.
-          <br>2. Open player settings during playback and switch the rendering engine between <strong>Hardware Acceleration</strong> and <strong>Software Compatibility Mode</strong>.
-          <br>3. Verify that your provider stream bandwidth matches your available connection.
+          <br>1. Check your Wi-Fi or cellular connection speed.
+          <br>2. Open <strong>Settings &gt; Playback &amp; EPG</strong> and adjust <strong>Stream Buffering</strong> (for example, switch to <strong>Extra Smooth</strong>).
+          <br>3. Lower <strong>Stream Quality</strong> in Player Settings if your connection is congested.
         </div>
       </details>
 
@@ -190,7 +200,7 @@
           <span class="faq-indicator" aria-hidden="true">+</span>
         </summary>
         <div class="faq-content">
-          EPG program listings are provided directly by your third-party playlist provider via XMLTV. If program schedules are blank or offset, check your device time zone in iOS Settings, and ensure your provider includes active <code>tvg-id</code> tags for your channel lineup. You can force-refresh the guide in <strong>Settings &gt; Refresh TV Guide</strong>.
+          TV Guide (EPG) listings are provided directly by your third-party playlist or portal provider. If program times are offset, adjust <strong>EPG Time Offset</strong> in <strong>Settings &gt; Playback &amp; EPG</strong> or check your device time zone settings.
         </div>
       </details>
 
@@ -222,7 +232,7 @@
         <div class="faq-content">
           All subscriptions and in-app purchases are securely processed by Apple Inc. through your Apple ID account:
           <br>• <strong>Auto-Renewal:</strong> Subscriptions automatically renew unless cancelled at least 24 hours prior to the end of the billing period.
-          <br>• <strong>Cancellation:</strong> You can cancel your subscription at any time in your iOS Settings (or App Store) &gt; [BRAND_NAME] &gt; Subscriptions.
+          <br>• <strong>Cancellation:</strong> You can cancel your subscription at any time in your iOS Settings (or App Store) &gt; STB Portal &amp; Perfect TV Player &gt; Subscriptions.
           <br>• <strong>Refunds:</strong> Refund requests are managed exclusively by Apple Inc. at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.
           <br>• <strong>Restore:</strong> If you reinstall the app or change devices, tap <em>Restore Purchases</em> at the bottom of the Pro screen to restore your active access.
         </div>
@@ -234,7 +244,7 @@
           <span class="faq-indicator" aria-hidden="true">+</span>
         </summary>
         <div class="faq-content">
-          KTLMA Player requires a recent iOS version on iPhone and iPod touch, iPadOS on iPad, or macOS on Apple Silicon Macs. A persistent internet connection is required to fetch and stream your playlists.
+          STB Portal &amp; Perfect TV Player requires a recent iOS version on iPhone and iPod touch, iPadOS on iPad, or macOS on Apple Silicon Macs. A persistent internet connection is required to fetch and stream your playlists.
         </div>
       </details>
     </div>
@@ -245,20 +255,20 @@
         <p class="response-desc">Our technical support team is standing by to help with playback setup, format questions, and bug reports. We reply to all inquiries within 24&ndash;48 hours.</p>
       </div>
       <div>
-        <a href="mailto:[SUPPORT_EMAIL]" class="btn-gold">
+        <a href="mailto:support@ktlmaplayer.app" class="btn-gold">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
           <span>Email Support</span>
         </a>
       </div>
     </section>
 
-    <section class="sys-card" aria-label="System Specifications">
-      <h2 class="sys-title">Platform &amp; Format Specifications</h2>
+    <section class="sys-card" aria-label="Supported Features">
+      <h2 class="sys-title">Supported Sources &amp; Media</h2>
       <ul class="sys-list">
-        <li><span>Supported Protocols</span><span>HLS (.m3u8), TS (.ts), MP4, MKV</span></li>
-        <li><span>Supported Playlists</span><span>M3U / M3U8, Xtream Codes API</span></li>
-        <li><span>Audio Capabilities</span><span>Multi-Track AAC, AC3, EAC3, MP3</span></li>
-        <li><span>Video Decoding</span><span>Apple VideoToolbox HW Acceleration</span></li>
+        <li><span>Supported Sources</span><span>M3U Playlists, Xtream Portals, STB Portal (Virtual ID), Local Files</span></li>
+        <li><span>Video Quality</span><span>SD, HD, 1080p &amp; 4K HDR</span></li>
+        <li><span>Audio Features</span><span>Multi-Track Audio, Audio Sync, Volume Boost &amp; Night Sound</span></li>
+        <li><span>Viewing Modes</span><span>Fullscreen, Floating Mini-Monitor, 2-Up Live View &amp; AirPlay</span></li>
       </ul>
     </section>
   </main>
@@ -273,7 +283,7 @@
         <a href="about.html" class="footer-link">About Us</a>
       </nav>
       <div class="footer-copy">
-        <span>&copy; 2026 KTLMA Player. All rights reserved.</span>
+        <span>&copy; 2026 STB Portal &amp; Perfect TV Player Studio. All rights reserved.</span>
         <span>Last updated: 2026-11-12</span>
       </div>
     </div>
