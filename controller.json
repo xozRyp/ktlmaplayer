@@ -12,7 +12,7 @@
   },
   "pages": {
     "onboarding": true,
-    "gettingStarted": false
+    "gettingStarted": true
   },
   "features": {
     "demo": true,
@@ -24,7 +24,7 @@
   "subscription": {
     "enabled": true,
     "paywallOnLaunch": false,
-    "vodLocked": false,
+    "vodLocked": true,
     "moviesLocked": false,
     "seriesLocked": false,
     "liveTvLocked": false,
