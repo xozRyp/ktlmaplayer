@@ -24,9 +24,9 @@
   "subscription": {
     "enabled": true,
     "paywallOnLaunch": false,
-    "vodLocked": true,
-    "moviesLocked": false,
-    "seriesLocked": false,
+    "vodLocked": false,
+    "moviesLocked": true,
+    "seriesLocked": true,
     "liveTvLocked": false,
     "qualityUpgradeEnabled": true
   },
