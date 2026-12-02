@@ -34,8 +34,8 @@
     "enabled": true,
     "paywallOnLaunch": false,
     "liveTvLocked": false,
-    "moviesLocked": false,
-    "seriesLocked": false,
+    "moviesLocked": true,
+    "seriesLocked": true,
     "qualityUpgradeEnabled": true
   },
   "ads": {
