@@ -67,11 +67,11 @@
     "adLoadRetryDelay": 3,
     "adUnits": {
       "banner": "",
-      "interstitial": "",
+      "interstitial": "ca-app-pub-9238291077605142/1148400758",
       "rewarded": "",
       "rewardedInterstitial": "",
-      "native": "",
-      "appOpen": ""
+      "native": "ca-app-pub-9238291077605142/1238745140",
+      "appOpen": "ca-app-pub-9238291077605142/7612581802"
     },
     "timing": {
       "interstitialMinInterval": 90,
