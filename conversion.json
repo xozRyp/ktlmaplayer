@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "lockMode": "soft",
   "softLockThreshold": 2,
   "sectionsLocked": {
