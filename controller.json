@@ -7,7 +7,7 @@
     "appStoreUrl": "",
     "playStoreUrl": "",
     "updateMessage": "A newer release of STB Portal & Perfect TV Player is available with playback improvements.",
-    "app_translate": false,
+    "app_translate": true,
     "app_translate_languages": ["en", "fr", "es", "ar", "de", "it", "pt", "tr"]
   },
   "pages": {
