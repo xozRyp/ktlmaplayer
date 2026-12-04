@@ -74,8 +74,8 @@
       "appOpen": "ca-app-pub-9238291077605142/7612581802"
     },
     "timing": {
-      "interstitialMinInterval": 90,
-      "appOpenMinInterval": 180,
+      "interstitialMinInterval": 60,
+      "appOpenMinInterval": 90,
       "appOpenMaxAgeHours": 4,
       "appOpenMinBackgroundTime": 30,
       "minBackgroundSecondsForResume": 30,
