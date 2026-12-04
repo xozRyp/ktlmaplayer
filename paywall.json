@@ -50,6 +50,12 @@
       "title": "200% Volume Boost & Night Sound",
       "subtitle": "Clearer late-night dialogue and up to 200% volume boost across every portal"
     },
+      {
+      "id": "unlock",
+      "icon": "unlock_VOD",
+      "title": "Instant Access to 10,000+ Movies & Series",
+      "subtitle": "Unlock our full on-demand library in 4K with zero waiting"
+      },
     {
       "id": "split_monitor",
       "icon": "split_monitor",
