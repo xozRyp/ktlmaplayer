@@ -75,7 +75,7 @@
     },
     "timing": {
       "interstitialMinInterval": 30,
-      "appOpenMinInterval": 90,
+      "appOpenMinInterval": 60,
       "appOpenMaxAgeHours": 4,
       "appOpenMinBackgroundTime": 30,
       "minBackgroundSecondsForResume": 30,
