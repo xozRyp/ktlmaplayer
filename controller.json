@@ -39,7 +39,7 @@
     "qualityUpgradeEnabled": true
   },
   "ads": {
-    "enabled": false,
+    "enabled": true,
     "showPrivacySettings": true,
     "enableNativeAds": true,
     "enableInterstitialAds": true,
@@ -67,11 +67,11 @@
     "adLoadRetryDelay": 3,
     "adUnits": {
       "banner": "",
-      "interstitial": "ca-app-pub-9238291077605142/1148400758",
+      "interstitial": "ca-app-pub-9238291077605142/3333556873",
       "rewarded": "",
       "rewardedInterstitial": "",
-      "native": "ca-app-pub-9238291077605142/1238745140",
-      "appOpen": "ca-app-pub-9238291077605142/7612581802"
+      "native": "ca-app-pub-9238291077605142/3152401503",
+      "appOpen": "ca-app-pub-9238291077605142/9694272470"
     },
     "timing": {
       "interstitialMinInterval": 60,
