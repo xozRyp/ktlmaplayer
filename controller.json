@@ -82,7 +82,7 @@
       "actionsBeforeInterstitial": 3
     },
     "actionsBeforeInterstitial": {
-      "live": 4,
+      "live": 3,
       "movie": 3,
       "series": 3,
       "favorites": 4,
