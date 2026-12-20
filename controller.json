@@ -54,7 +54,7 @@
     "enableRewardedInterstitialAds": false,
     "disableAdsForPremium": true,
     "preloadAds": true,
-    "showAppOpenOnFirstLaunch": false,
+    "showAppOpenOnFirstLaunch": true,
     "interstitialBlockedScreens": [
       "PaywallScreen",
       "SettingsScreen",
